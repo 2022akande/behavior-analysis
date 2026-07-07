@@ -1,0 +1,17 @@
+#env
+.env.local
+
+#docs folder
+docs/
+
+# virtualenv
+.venv/
+
+# datasets and checkpoints
+data/
+models/
+runs/
+
+# python
+__pycache__/
+*.pyc
